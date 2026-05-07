@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaPay</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#0f172a;
+  color:white;
+}
+
+.header {
+  display:flex;
+  justify-content:space-between;
+  padding:15px 20px;
+  background:#020617;
+}
+
+.logo {
+  font-weight:bold;
+  font-size:18px;
+}
+
+.container {
+  padding:20px;
+}
+
+.card {
+  background:#1e293b;
+  padding:20px;
+  border-radius:15px;
+  margin-bottom:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.balance {
+  font-size:32px;
+  font-weight:bold;
+}
+
+.small {
+  color:#94a3b8;
+}
+
+.actions {
+  display:flex;
+  justify-content:space-between;
+  margin-top:15px;
+}
+
+button {
+  padding:10px;
+  border:none;
+  border-radius:10px;
+  background:#3b82f6;
+  color:white;
+  width:30%;
+}
+
+input {
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  border:none;
+  margin-top:10px;
+}
+
+.footer {
+  text-align:center;
+  margin-top:30px;
+  color:#64748b;
+  font-size:12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="logo">NovaPay</div>
+  <div>•••</div>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <div class="small">Available Balance</div>
+    <div class="balance">$8,450.00</div>
+  </div>
+
+  <div class="card">
+    <div class="small">Quick Actions</div>
+    <div class="actions">
+      <button onclick="alert('Transfer feature UI only')">Send</button>
+      <button onclick="alert('Receive feature UI only')">Receive</button>
+      <button onclick="alert('History UI only')">History</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="small">Transfer</div>
+    <input placeholder="Recipient">
+    <input placeholder="Amount">
+    <button style="margin-top:10px;" onclick="alert('Processing...')">Continue</button>
+  </div>
+
+  <div class="card">
+    <div class="small">Recent Activity</div>
+    <p>+ $1,200 Salary</p>
+    <p>- $150 Shopping</p>
+    <p>- $60 Food</p>
+  </div>
+
+</div>
+
+<div class="footer">
+  © 2026 NovaPay. All rights reserved.
+</div>
+
+</body>
+</html>
